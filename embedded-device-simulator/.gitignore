@@ -1,0 +1,5 @@
+build/
+logs/*.log
+*.o
+*.out
+compile_commands.json
